@@ -9,3 +9,14 @@ Here are the requirements for the project
 6-letter words
 
 Find one 6-letter word and all combinations of words with fewer letters.
+
+
+     START
+       |
+   FETCH WORDS
+       |
+      GUI -------------- TIMER
+       |      +--------- LETTERS AREA
+       |      +--------- WORDS LIST
+       |
+     EVENTS  
