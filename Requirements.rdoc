@@ -1,5 +1,6 @@
-
 === Here are the requirements for the project
+
+Copy of Android game : "Bubble Bots"
 
 - 3-letter words
 - 4-letter words
