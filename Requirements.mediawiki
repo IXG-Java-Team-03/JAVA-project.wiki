@@ -15,7 +15,7 @@ Find one 6-letter word and all combinations of words with fewer letters.
        |
    FETCH WORDS
        |
-      GUI -------------- TIMER
+      GUI ----+--------- TIMER
        |      +--------- LETTERS AREA
        |      +--------- WORDS LIST
        |
