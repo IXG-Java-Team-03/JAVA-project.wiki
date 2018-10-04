@@ -26,3 +26,4 @@ Find one 6-letter word and all combinations of words with fewer letters.
           +----- HIGH SCORE
           +----- NEXT STAGE
 
+Buttons : clear, randomize, check
