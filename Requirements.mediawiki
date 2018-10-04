@@ -1,6 +1,6 @@
 Here are the requirements for the project
 
-3-letter words
+- 3-letter words
 
 4-letter words
 
